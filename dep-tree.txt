@@ -1,0 +1,18 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.bank:interbank-payment-service >-----------------
+[INFO] Building interbank-payment-service 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- dependency:3.9.0:tree (default-cli) @ interbank-payment-service ---
+[INFO] com.bank:interbank-payment-service:jar:0.0.1-SNAPSHOT
+[INFO] +- com.fasterxml.jackson.core:jackson-databind:jar:2.20.2:compile
+[INFO] +- com.fasterxml.jackson.core:jackson-core:jar:2.20.2:compile
+[INFO] \- com.fasterxml.jackson.core:jackson-annotations:jar:2.20:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.276 s
+[INFO] Finished at: 2026-03-22T22:10:17Z
+[INFO] ------------------------------------------------------------------------
